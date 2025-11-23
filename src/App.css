@@ -1,18 +1,185 @@
-.App {
-  text-align: center;
+/* Сброс стандартных стилей для body и html */
+body, html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  height: 100%;
 }
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.AppWrapper {
+  display: grid;
+  grid-template-areas:
+    "h h"
+    "n c"
+    "g g"; /* Добавлено место для футера */
+  grid-template-columns: 2fr 10fr;
+  grid-template-rows: auto 1fr auto; /* Шапка и подвал фиксированного размера */
+  min-height: 100vh;
+  /* grid-gap: 10px; */
+}
+
+.header {
+  grid-area: h;
+  background-color: #4a90e2; /* Более приятный синий */
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Распределение элементов шапки */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  z-index: 10;
+}
+
+.nav {
+  grid-area: n;
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+  overflow-y: auto;
+}
+
+.content {
+  grid-area: c;
+  background-color: #ffffff;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Расстояние между элементами контента */
+}
+ .nav {
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+  }
 
 .App-logo {
-  height: 40vmin;
+  height: 40px;
   pointer-events: none;
+  margin-right: 10px;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+@media (max-width: 768px) {
+  .AppWrapper {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "h"
+      "n"
+      "c"
+      "g";
+  }}
+/*____________________гриды для теста______________________*/
+.grid{
+  grid-area: g;
+  
 }
+.body-grid{
+  margin: 30px auto;
+display: inline-grid;
 
+grid-template-columns: 200px 200px 200px;
+}
+.body-item{
+border: 2px dashed rgb(77, 75, 75);
+padding: 30px;
+text-align: center;
+}
+.grid_wrapper{
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(116, 103, 116);
+  display: grid;
+  grid-template-areas:
+    "h h "
+    "s c ";
+  grid-template-columns: 300px 1fr;
+  grid-template-rows: 100px 1fr;
+}
+.grid_header,.grid_content,.grid_side{
+  margin: 0 0 10px 0;
+  border: 2px dashed rgb(77, 75, 75);
+  padding: 30px;
+  text-align: center;
+}
+.grid_header{
+  grid-area: h;
+}
+.grid_side{
+  grid-area: s;
+}
+.grid_content{
+  grid-area: c;
+}
+/* .footerStyle {
+  width: 100%;
+  height: 100px;
+  background-color: rgb(32, 32, 32);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+.bodyStyle{
+  width: 100%;
+  height: 400px;
+  background-color: rgb(248, 194, 16);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.ulStyle{
+  text-align: center;
+  list-style-type: none;
+  display: inline;
+  margin: 0;
+  padding-top: 40px;;
+}
+.headerStyle{
+  width: 100%;
+  height: 100px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  display: inline;
+  list-style-type: none;
+}
+a{
+  text-decoration: none;
+}
+.aStyle{
+  text-align: center;
+  list-style-type: none;
+  display: inline;
+  margin: 20px 15px;
+  font-size: 30px;
+  color: #ffffff;
+  cursor: pointer;
+  text-shadow: #282c34 2px 2px 4px;
+  
+}
+.liStyle {
+  text-align: center;
+  list-style-type: none;
+  display: inline;
+  margin: 0 15px;
+  font-size: 10px;
+  color: #ffffff;
+  cursor: pointer;
+}
+p{
+  font-size: 30px;
+  color: red;
+  text-align: center;
+}
 .App-header {
   background-color: #282c34;
   min-height: 100vh;
@@ -35,4 +202,4 @@
   to {
     transform: rotate(360deg);
   }
-}
+}  */

@@ -1,25 +1,37 @@
-import logo from './logo.svg';
+import Header from './components/Header.jsx';
+import Navbar from './components/Navbar.jsx';
+import Profile from './components/Profile.jsx';
+
 import './App.css';
 
-function App() {
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+     <div className='App'>
+      <div className="AppWrapper">
+        <Header />
+        <Navbar />
+        <Profile />
     </div>
+    <div className='grid'>
+        <div className='body-grid'>
+          <div className='body-item'><a href='#'>Item 1</a></div>
+          <div className='body-item'><a href='#'>Item 2</a></div>
+          <div className='body-item'><a href='#'>Item 3</a></div>
+          <div className='body-item'><a href='#'>Item 4</a></div>
+          <div className='body-item'><a href='#'>Item 5</a></div>
+          <div className='body-item'><a href='#'>Item 6</a></div>
+        </div>
+    </div>
+    <h1>Имена областей</h1>
+    <div className='grid_wrapper'>
+      <header className='grid_header'>Шапка</header>
+      <aside className='grid_side'>Сайдбар</aside>
+      <main className='grid_content'>Контент</main>
+    </div>
+  </div>
   );
 }
+
+
 
 export default App;
