@@ -1,0 +1,17 @@
+.content {
+  grid-area: c;
+  background-color: #ffffff;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Расстояние между элементами контента */
+}
+ .nav {
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+  }
+ .item {
+  color: rgb(119, 122, 120);
+  padding: 10px;
+}

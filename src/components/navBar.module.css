@@ -1,0 +1,16 @@
+ .nav {
+  grid-area: n;
+  background-color: #272525;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+  overflow-y: auto;
+}
+.item {
+  color: azure;
+}
+.item.active {
+  font-weight: regular;
+  color: #aaaaaa;
+  border: 1px solid #555555;
+  padding: 3px;
+}

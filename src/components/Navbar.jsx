@@ -1,12 +1,12 @@
-
+ import style from'./navBar.module.css';
 const Navbar = () => {
-    return (<nav className='nav'>
+    return (<nav className={style.nav}>
             
-                <div><a href='#'>Profile </a></div>
-                <div><a href='#'>Messeges</a></div>
-                <div><a href='#'>News</a></div>
-                <div><a href='#'>Music</a></div>
-                <div><a href='#'>Settings</a></div>
+                <div className={style.item}><a href='#'>Profile </a></div>
+                <div className={`${style.item} ${style.active}`}><a href='#'>Messeges</a></div>
+                <div className={style.item}><a href='#'>News</a></div>
+                <div className={style.item}><a href='#'>Music</a></div>
+                <div className={style.item}><a href='#'>Settings</a></div>
             </nav>
     );
 }
