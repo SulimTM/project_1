@@ -1,0 +1,9 @@
+ .item {
+  color: rgb(179, 179, 179);
+  padding: 10px;
+}
+.item img {
+    width: 3%;
+    height: auto;
+    border-radius: 50%;
+}

@@ -1,4 +1,4 @@
-import logo from './../Image/logo/AFAо.png';
+import logo from './../../Image/logo/AFAо.png';
 import style from'./header.module.css';
 const Header = () => {
 return (

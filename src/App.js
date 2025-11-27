@@ -1,6 +1,6 @@
-import Header from './components/Header.jsx';
-import Navbar from './components/Navbar.jsx';
-import Profile from './components/Profile.jsx';
+import Header from './components/Header/Header.jsx';
+import Navbar from './components/NavBar/Navbar.jsx';
+import Profile from './components/Profile/Profile.jsx';
 
 import './App.css';
 
